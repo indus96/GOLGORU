@@ -25,15 +25,21 @@ Tap **+** at the bottom right (or + on the Home budget card, or the budget widge
   as an **orange dashed** section. Repeating income still to come (like a salary) is hatched.
 - **Categories over budget** as chips ("Travel +47%").
 - Records by day below, and for the current month, repeats still to come.
+- **Month-end check** (from 4.6.0) — the "November check · N worth a look · checked a/b ›" row above the list. The app gathers entries
+  worth a second look: the same amount twice (same day, or same category within three days), cashback or refunds recorded as spending,
+  savings recorded as spending, and amounts of 50,000 or more over three times the category's usual. Mark them "It's right" or "Fix".
+  Tick off the rest with the circles ("Unchecked only" shows what is left) until the month shows all checked. Ticks do not change any totals
+  and travel with sync and view sharing.
 - Use ‹ › at the top to see earlier months. **"2026 review"** next to it opens the year in review (below).
 
 ## By category
 
-- Spending as **category blocks** — size is share, and a category over budget gets an orange outline.
+- Spending as **category blocks** — size is share, and a category over budget gets an orange outline. Tap a block (or just hover on Mac,
+  from 4.6.0) for a bubble with its name, share, amount and budget — even blocks too small for a label. "View category ›" opens it.
 - Grouped into **Fixed** (the same each month) and **Living** (changes month to month), each with spent / budget.
 - **To assets** lists what went to accounts and pockets next to the plan — rows with a repeat show as planned, others as not yet.
 - Tap a category for a **12-month bar chart** (six at a time, swipe for earlier months — from 4.2.0; from 4.5.0 switch to "12 mo" for the whole year) and its records,
-  and record straight into it.
+  and record straight into it. From 4.6.0 To assets and Income categories open the same screen.
 
 ## Year in review
 
@@ -47,9 +53,10 @@ Tap **"2026 review"** at the right of the month header. Everything is worked out
   the year, and a category with plenty left. Tap one to jump to its section.
 - **Month by month** — spending and to-assets bars (the biggest month in orange) and a **dashed income line** (from 4.4.0).
   **Tap a month** for its income, top categories, money sent to assets and big expenses, and "Open month N in Budget".
-- **Income** (from 4.4.0) — the year's total, monthly average and change from last year, income **by category** (salary, bonus …)
+- **Money in and out** (income from 4.4.0; from 4.6.0 switch between income, spent and to assets at the top) — the year's total, monthly average and change from last year, income **by category** (salary, bonus …)
   with shares, and a **monthly** chart stacked by category. Occasional income such as a bonus tells you which months it came in.
-  Tap a month for its categories and entries, or a category for its 12 months.
+  Tap a month for its categories and entries, or a category for its 12 months. Spent and to assets also show their share of income;
+  with more than six categories you see the top five and "N more".
 - **Budget check** — the budget in the middle, **under budget** to the left, **over budget** to the right (in money, not ratios).
   The yearly budget is today's monthly budget × the months counted.
 - **Shares and big expenses** — fixed · living · optional · occasional, recurring spending, the five biggest expenses.
@@ -68,9 +75,9 @@ Pockets are envelopes for a purpose — travel, gifts, the car.
 - Balance = starting balance + money in − money spent. Each pocket shows this year's in and out and its balance.
 - **Check against the bank** — enter your bank balance and it shows only the difference from the pocket total (the number stays on this device).
 
-## Import from card screenshots
+## Import from card and bank screenshots
 
-**Import from card screenshots** on the Budget tab → screenshots of a card or budgeting app's transaction list (several at once),
+**Import from card or bank screenshots** on the Budget tab → screenshots of a card, bank or budgeting app's transaction list (several at once),
 a file on Mac, or paste.
 
 - It reads date, merchant and amount lines into a list. Turn rows on or off, change categories, then **Save N**.
@@ -78,6 +85,12 @@ a file on Mac, or paste.
 - Rows you **already recorded** (same day, same amount) are left off.
 - The text is read **on your device** (Apple Vision on Apple devices, the on-device ML Kit model on Android). Images are never sent or stored.
 - If a card app marks a refund only with the word for "cancelled" (no minus sign), it may read as spending — just turn that row off.
+- **Bank statements** (from 4.6.0, KakaoBank and others) — "−" is spending and the time · balance line under each row is skipped.
+  A memo starting with a date like "11/25" is recorded on that day (shown with the year, e.g. "11/25/25", when it differs from the screen's).
+- **Screens with no date line** (from 4.6.0) — pick one date for all those rows at the top, and tap a row's date to change just that one.
+  Rows whose date line scrolled off are marked "approx.".
+- Money going out can be filed under a **To assets** category (savings, investments and more, from 4.6.0), so it does not count as spending.
+  Pick it once and later screenshots follow.
 
 ## Home and widget
 
@@ -104,6 +117,10 @@ From 4.1.0 the first screen is a short index — tap to go one step in (on wide 
 - **Categories · budgets** — pick spending, to assets or income at the top; spending is grouped (fixed, living, optional, occasional).
   Change a name, group or monthly budget, or add a category. Hidden categories are folded under "Hidden" at the bottom.
 - **Repeating records** — see what repeats; tap to edit, swipe to stop.
+- **Shared account** (from 4.6.0, off by default) — for an account two people pay living money into. Enter the two payers, the name the bank
+  shows for each and the agreed split, and the month shows who paid how much and who is short. Screenshot import picks the payer from the depositor name.
+- **Income categories** — ten from 4.6.0: salary, bonus, side income and business, interest and dividends, refunds, insurance payouts,
+  benefits, allowance and gifts, second-hand sales. Memos like "interest" or "tax refund" pick the right one from the start.
 - **Move · backup** — see "Moving to another device" below.
 - **CSV import · export** — a year's records as a CSV file, and CSV import (below).
 
