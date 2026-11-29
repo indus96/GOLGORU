@@ -906,6 +906,30 @@ def build_blog(folder, site):
 BLOG_URLS = [url for folder, site in BLOGS.items() for url in build_blog(folder, site)]
 
 
+def write_newest_redirect():
+    """golgoru.app/new/ — 네 블로그를 통틀어 가장 최근 글로 보낸다(인스타 프로필 링크용, 2026-11-29).
+    목록으로 들어온 인스타 방문이 글로 넘어가지 않아서(11/23~29 목록 11회 · 글 0회) 글로 바로 보낸다.
+    ?from=ig 같은 꼬리표는 그대로 넘긴다 — site.js 가 그걸로 들어온 곳을 센다."""
+    newest = max(((p["date"], folder, p["slug"]) for folder in BLOGS for p in read_posts(folder)), default=None)
+    if not newest:
+        return
+    _, folder, slug = newest
+    target = f"/{folder}/{slug}.html"
+    out = pathlib.Path("new"); out.mkdir(exist_ok=True)
+    (out / "index.html").write_text(f"""<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>골고루 블로그 — 새 글</title>
+<link rel="canonical" href="{SITE}{target}">
+<meta http-equiv="refresh" content="0; url={target}">
+<script>location.replace('{target}' + location.search);</script>
+</head><body><p><a href="{target}">새 글 보기</a></p></body></html>
+""", encoding="utf-8")
+
+
+write_newest_redirect()
+
+
 def write_sitemap():
     """색인 대상 주소를 한 곳에 모아 준다.
 
