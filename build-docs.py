@@ -638,7 +638,24 @@ def build_commons():
     for draft in drafts:
         (out / f"{draft['id']}.html").write_text(commons_page(draft), encoding="utf-8")
     (out / "index.html").write_text(commons_index(drafts), encoding="utf-8")
+    write_commons_static(drafts)
     print(f"built c/d/ — 조합 {len(drafts)}개")
+
+
+def write_commons_static(drafts, n=24):
+    """/c/ 는 목록을 JS 로 불러와서, 구글이 빈 페이지(Soft 404)로 본다(2026-11-29 서치콘솔).
+    인기 조합 몇 개를 고정 HTML 로 넣어 두고, 실제 목록이 그려지면 JS 가 이 덩어리를 지운다."""
+    rows = "\n".join(
+        f'    <li><a href="d/{d["id"]}.html">{esc(d["name"])}</a> — '
+        f'{esc(" · ".join(f"{name} {w:g}%" for _, name, w in commons_lines(d)[:3]))}</li>'
+        for d in drafts[:n])
+    block = (f'<section id="static-list" class="static-list">\n  <h2>많이 본 조합</h2>\n  <ul>\n{rows}\n  </ul>\n'
+             f'  <p><a href="d/">주제별로 전부 보기 →</a></p>\n</section>')
+    page = pathlib.Path("c/index.html")
+    html = page.read_text(encoding="utf-8")
+    html = re.sub(r"<!-- static-commons -->.*?<!-- /static-commons -->",
+                  lambda _: f"<!-- static-commons -->\n{block}\n<!-- /static-commons -->", html, flags=re.S)
+    page.write_text(html, encoding="utf-8")
 
 
 if __name__ == "__main__" and "--commons" in __import__("sys").argv:
