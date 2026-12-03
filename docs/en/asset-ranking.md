@@ -14,6 +14,8 @@ different number columns, and it was never obvious which one to look at.
 2. Choose **by account / by holding**.
    By account groups them; by holding flattens them —
    a holding spread over several accounts is merged into one row that names the accounts.
+   Just below sits a **share chart** (from 4.7.0) like the one on Home — one block per account (real estate as one) or per holding
+   (cash as one), sized by share and coloured by today's move. Tap a block (or hover on Mac) for its name, share, amount and move.
 3. Sorting is **by amount · by gain · by name**.
    Tap the same one again to flip to ascending.
 4. Accounts and holdings that drifted carry a badge next to the name, like **`+5.0 pp`**.
@@ -24,7 +26,8 @@ In By holding, tap **Cash** to see how much sits in each account (dollar cash in
 to see each real-estate item with its amount and original account. Tap a line to open that account.
 
 Tap a row for the account detail. **Edit** there changes quantity · average cost · target weight ·
-cash, and tapping a holding shows its price and chart.
+cash, and tapping a holding shows its price and chart. An account holding dollars shows cash as two rows, **Won cash · Dollar cash**
+(from 4.7.0 — dollar cash in dollars, with the won value below).
 
 > On Mac and iPad the accounts sit **already expanded**, side by side. There is nothing to tap into.
 

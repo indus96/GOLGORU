@@ -135,8 +135,16 @@ From 4.1.0 the first screen is a short index — tap to go one step in (on wide 
   take the budgets and names from the old one. Importing twice does not add rows twice.
 - **Import from CSV** — Golgoru's own CSV goes straight in; for another budgeting app it guesses the date, amount, memo, category and
   type columns, which you can change. Korean Excel CSVs (CP949) are read too. Rows go through the same review as screenshot import;
-  rows already recorded and transfers (card bills) start unticked. Save Excel files (.xlsx) as CSV first. A CSV holds records only,
+  rows already recorded and transfers (card bills) start unticked. A CSV holds records only,
   so budgets, repeats and pockets do not move.
+- **Bank Excel statements (.xlsx)** (from 4.7.0) — choose the Excel file your bank app exports (KakaoBank and others), also from
+  "Pick an Excel / CSV file" on the screenshot import screen. A password-protected file asks for the password, is opened on the device,
+  and the password is not saved.
+  - **"Places to categorise — N places · M rows"** at the top: pick once per place and every row from it is filled. Open a group to see
+    each row's date, time and amount. Changing one row below changes the other rows from that place too (rows you picked yourself stay).
+  - **Save stays at the bottom** ("N rows still need a category"), so a year can be done in sittings — reopening the file shows
+    "Remaining only" by default and hides rows already recorded ("All" shows everything).
+  - Rows you switch off and save past (a payment and its refund, say) are remembered and hidden next time as skipped, on that device only.
 - Files are read and written on your device only — never sent to Golgoru's servers.
 
 ## Where your records live
