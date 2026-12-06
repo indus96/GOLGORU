@@ -37,7 +37,7 @@ ETF 몇 개로 연금저축 · IRP 를 굴리다 보면, 오른 종목은 비중
 ## 함께 보기
 
 - [IRP · 퇴직연금 DC 위험자산 70% 맞추는 법](guide-irp-risk-70.html)
-- [연금 ETF 조합 모음](portfolio-pension.html)
+- [연금 포트폴리오 예시](portfolio-pension.html)
 - [조정안 — 목표와의 차이 계산](allocation-rebalancing.html)
 
 > 이 글은 일반적인 안내이며 투자 권유나 자문이 아닙니다. 투자 판단과 책임은 본인에게 있습니다.

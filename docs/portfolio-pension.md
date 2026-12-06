@@ -1,6 +1,7 @@
-# 연금 ETF 조합 모음 — 연금저축 · 퇴직연금 DC · IRP
+# 연금 포트폴리오 예시 — 연금저축 · IRP · DC ETF 조합
 
-연금 계좌에서 국내 상장 ETF 로 굴리는 포트폴리오 예시를 모았습니다.
+연금 포트폴리오를 어떻게 짤지 고민이라면 이 예시부터 보세요. 연금 계좌에서
+국내 상장 ETF 로 굴리는 조합을 모았습니다.
 **개인연금저축**은 배분 제한이 없고, **퇴직연금 DC 와 IRP** 는 위험자산 70% 한도가
 있어 안전자산(채권 등)을 30% 이상 담아야 합니다 — 아래 예시는 그 규칙에 맞게
 짜여 있습니다.
@@ -34,10 +35,10 @@
 
 - [IRP · 퇴직연금 DC 위험자산 70% 맞추는 법](guide-irp-risk-70.html)
 - [연금저축 ETF 리밸런싱 — 언제, 얼마나](guide-pension-rebalancing.html)
-- [ISA ETF 조합 모음](portfolio-isa.html)
+- [ISA에 담을 ETF 예시](portfolio-isa.html)
 - [월배당 ETF 포트폴리오 모음](portfolio-monthly-dividend.html)
 - [미국지수 ETF 포트폴리오 모음](portfolio-us-index.html)
-- [국내지수 ETF 포트폴리오 모음](portfolio-kr-index.html)
+- [코스피 ETF 포트폴리오 예시](portfolio-kr-index.html)
 
 > 여기 실린 조합은 널리 알려진 배분을 참고한 **예시이며 참고용**입니다.
 > 특정 종목의 매수 권유나 투자자문이 아니고, 지난 성과가 앞으로를 보장하지

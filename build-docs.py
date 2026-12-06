@@ -690,8 +690,8 @@ def recruit_html(root):
     if not ANDROID_TESTING:
         return ""
     names = " · ".join(ANDROID_TESTING)
-    return (f'<p class="recruit"><strong>안드로이드 테스터 모집 중</strong> — {names}는 아이폰에 나와 있고, '
-            f'안드로이드는 구글 플레이 정식 공개 전입니다. 먼저 써 보실 분은 '
+    return (f'<p class="recruit"><strong>안드로이드 테스터 모집 중</strong> — 아이폰에 나와 있는 {names}의 '
+            f'안드로이드판은 구글 플레이 정식 공개 전입니다. 먼저 써 보실 분은 '
             f'<a href="{root}apps/android-test.html">테스트 참여</a>로 오세요.</p>')
 
 

@@ -28,10 +28,10 @@
 
 ## 함께 보기
 
-- [연금 ETF 조합 모음 — 연금저축·퇴직연금 DC·IRP](portfolio-pension.html)
-- [ISA ETF 조합 모음](portfolio-isa.html)
+- [연금 포트폴리오 예시 — 연금저축 · IRP · DC](portfolio-pension.html)
+- [ISA에 담을 ETF 예시](portfolio-isa.html)
 - [미국지수 ETF 포트폴리오 모음](portfolio-us-index.html)
-- [국내지수 ETF 포트폴리오 모음](portfolio-kr-index.html)
+- [코스피 ETF 포트폴리오 예시](portfolio-kr-index.html)
 
 > 여기 실린 조합은 널리 알려진 배분을 참고한 **예시이며 참고용**입니다.
 > 특정 종목의 매수 권유나 투자자문이 아니고, 지난 성과가 앞으로를 보장하지
