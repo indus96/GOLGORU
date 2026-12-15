@@ -37,6 +37,9 @@ For VIX and the high-yield spread the app shows the source and the 10-year rank 
 **Korea · US** give a one-line verdict, the temperature and index over 3 months · 1 year · 5 years (press and slide on the chart
 to see a day), and each question's three-month trend with its gauges in plain words.
 
+The **Korea** tab also has **"Who bought and sold"** (from 4.8.0) — KOSPI net buying by foreign investors, institutions and individuals
+over the last 20 trading days, and a daily bar for foreign investors (red buying, blue selling). It is shown only; it is not part of the temperature.
+
 **Yours** puts the market and your portfolio on the same date axis.
 
 1. **Your return** — your return from the same starting day (bold gold) and KOSPI · S&P 500 (dotted), with the chosen **gauge**

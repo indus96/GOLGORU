@@ -11,6 +11,8 @@ Money sent to savings, pension or brokerage accounts is recorded as **To assets*
 Tap **+** at the bottom right (or + on the Home budget card, or the budget widget).
 
 - **Spending · Income · To assets**, an amount, a memo and a date.
+- **Add and subtract in the amount field** (from 4.8.0) — type something like "12,000+3,200" and "= KRW 15,200" shows below; leaving the field or tapping "=" turns it into that amount.
+  On iPhone and Android use the **+ − =** keys right above the keypad; on Mac, the keyboard. Saving with the sum still in the field saves the result.
 - **Category** — pick it from the chips. Type a memo and it picks the category you used last time for the same memo,
   and offers memo suggestions.
 - **Repeat** — none · weekly · monthly · yearly, based on the date you picked (the 31st falls on the last day of shorter months;
