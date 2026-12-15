@@ -3,7 +3,7 @@
 Golgoru (“the app”) does not store your asset data on our servers.
 This page explains what the app handles, where it is kept, and what leaves the device.
 
-> Last updated: 2026-11-16
+> Last updated: 2026-12-15
 
 ## What the app handles
 
@@ -128,6 +128,22 @@ server (Cloudflare Workers · D1). No outside analytics SDK is used.
 - Records are kept for **one year**, then deleted automatically.
 - The install ID disappears when you delete the app; a reinstall makes a new one that is not linked to the old records.
 
+## AI assistant link (only if you turn it on)
+
+If you turn on Settings › AI assistant link, the app creates a "Golgoru" folder and one "Golgoru AI summary" document in
+**your own Google Drive** and rewrites that document whenever you open the app. If you have connected an AI assistant such as
+Duet or Muse to your Drive, that assistant can read the document.
+
+- Permission requested: `https://www.googleapis.com/auth/drive.file` — the app creates, edits and deletes **only files it made**. It cannot see your other Drive files.
+  On Apple devices already signed in for Sheets, only this permission is added; otherwise this is the first sign-in.
+- What the document holds: only the scope you pick.
+  **Summary only** (default) — total assets, allocation by asset class, gap to target, month-end values, and budget totals by month and category.
+  **Everything** — the summary plus value by account (by the names you gave them), holdings, and budget entries from the last 12 months (with memos).
+- What it never holds: account numbers, broker keys, sign-in details. Runs of six or more digits in names or memos (account- or phone-number shapes) are masked down to their last four digits.
+- The document goes straight from the app to your Google Drive. **It does not pass through Golgoru's servers**, and we cannot see it.
+  Which assistant reads it depends on the Drive connection you set up in that assistant — its handling follows that service's own policy.
+- Turning it off makes the app delete the document and the folder. The feature is not shown in Sample mode.
+
 ## What leaves the device
 
 The app uses its own serverless functions (Cloudflare Workers) for prices and news.
@@ -197,6 +213,7 @@ This has nothing to do with the asset data inside the app.
 - Deleting the app deletes everything it stored on the device.
 - Disconnecting the Google Sheets link (Apple devices only) removes the stored token from the keychain.
   The sheet itself is yours, so the app does not delete it.
+- Turning off AI assistant link deletes the "Golgoru AI summary" document and folder the app made.
 - You can revoke the app's access at any time on the
   [Google account permissions page](https://myaccount.google.com/permissions).
 
