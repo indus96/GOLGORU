@@ -48,6 +48,15 @@ same app-only area, with the same file protection.
   server, so they are neither stored nor logged.
 - A code someone sends you joins your list **only when you press save**, and the app re-checks every value first.
 
+### AI assistant link (from 4.9, only when turned on)
+
+Turn on Settings › AI assistant link and the app keeps one “Golgoru AI summary” document in **your own Google Drive**, rewritten whenever you open the app.
+
+- One permission, `drive.file` — the app handles **only files it created** and cannot see anything else in your Drive.
+- You pick what it includes (summary only or everything). Account numbers, broker keys and sign-in details are never included.
+- The document goes straight from your device to your Drive. **It does not pass through Golgoru's servers.**
+- Turning it off deletes the document and its folder.
+
 ### Google Sheets link (iPhone · iPad · Mac)
 
 The Android app has no sheet link — it works with the sample or with assets you enter.

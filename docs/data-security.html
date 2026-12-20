@@ -69,6 +69,9 @@
 <h3>짜보기로 만든 구성안 (1.3.0부터)</h3>
 <p>아직 사지 않은 구성이라 원장과 섞이지 않고 <strong>따로 저장됩니다.</strong> 원장과 같은 앱 전용 영역에 파일로 두고 같은 파일 보호 속성을 붙입니다.</p>
 <ul><li><strong>Apple 기기</strong> — 아이폰 · 아이패드 · 맥이 같은 목록을 보도록 본인 iCloud에 미러링합니다.</li><li><strong>Android</strong> — 기기 안에만 있습니다.</li><li>남에게 보낸 <strong>공유 링크의 구성은 주소의 <code>#</code> 뒤에</strong> 실립니다. URL 조각은 서버로 전송되지 않아 저장되지도, 접속 기록에 남지도 않습니다.</li><li>받은 코드는 <strong>저장을 눌러야</strong> 목록에 들어가고, 값의 범위를 앱이 다시 검사합니다.</li></ul>
+<h3>AI 비서 연결 (4.9부터, 켠 경우에만)</h3>
+<p>설정 › AI 비서 연결을 켜면 앱이 <strong>내 Google 드라이브</strong>에 「골고루 AI 요약」 문서 하나를 만들고 앱을 열 때마다 새로 씁니다.</p>
+<ul><li>권한은 <code>drive.file</code> 하나 — <strong>앱이 만든 파일만</strong> 다룹니다. 드라이브의 다른 파일은 보지 못합니다.</li><li>담을 범위(요약만 · 전부)는 직접 고릅니다. 계좌번호 · 증권사 키 · 로그인 정보는 어떤 범위에서도 담지 않습니다.</li><li>문서는 기기에서 드라이브로 바로 갑니다. <strong>골고루 서버를 거치지 않습니다.</strong></li><li>끄면 앱이 그 문서와 폴더를 지웁니다. 자세한 것은 <a href="privacy.html">개인정보처리방침</a>.</li></ul>
 <h3>Google Sheets 연동 (iPhone · iPad · Mac)</h3>
 <p>Android 앱에는 시트 연동이 없습니다 — 둘러보기와 앱에 직접 입력 두 가지로 씁니다. Android에서 Google 로그인이 뜨는 자리는 기기 간 공유를 켤 때 한 번뿐이고, 그때의 권한은 <code>drive.file</code> 하나입니다(위 참조).</p>
 <p>앱은 사용자의 스프레드시트에서 정규화된 <code>App_Data_*</code> 탭만 읽습니다.</p>
