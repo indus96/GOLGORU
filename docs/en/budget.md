@@ -25,6 +25,8 @@ Tap **+** at the bottom right (or + on the Home budget card, or the budget widge
   last month by the same day.
 - The income bar — spending · to assets · left in the bank. In a month you spent more than came in, the overspent part shows
   as an **orange dashed** section. Repeating income still to come (like a salary) is hatched.
+- **Usual spending** (from 4.10.0) — the big number, the spending line and the last-month comparison leave out the **Occasional** group
+  (furniture, trips and so on). Occasional spending is listed separately below. The income bar still shows everything that went out.
 - **Categories over budget** as chips ("Travel +47%").
 - Records by day below, and for the current month, repeats still to come.
 - **Month-end check** (from 4.6.0) — the "November check · N worth a look · checked a/b ›" row above the list. The app gathers entries
@@ -32,13 +34,18 @@ Tap **+** at the bottom right (or + on the Home budget card, or the budget widge
   savings recorded as spending, and amounts of 50,000 or more over three times the category's usual. Mark them "It's right" or "Fix".
   Tick off the rest with the circles ("Unchecked only" shows what is left) until the month shows all checked. Ticks do not change any totals
   and travel with sync and view sharing.
+- **Month-end check: "Looks missing"** (from 4.10.0) — a category that had a similar amount in each of the last three months but nothing this month.
+  "Record" fills in the usual amount, or say it isn't there this month. Categories with a repeat are left out, since the app records them itself.
+- **Month-end check: "New places"** (from 4.10.0) — places not seen in the past year, to confirm or delete. Shown once you have three months of records.
 - Use ‹ › at the top to see earlier months. **"2026 review"** next to it opens the year in review (below).
 
 ## By category
 
 - Spending as **category blocks** — size is share, and a category over budget gets an orange outline. Tap a block (or just hover on Mac,
   from 4.6.0) for a bubble with its name, share, amount and budget — even blocks too small for a label. "View category ›" opens it.
-- Grouped into **Fixed** (the same each month) and **Living** (changes month to month), each with spent / budget.
+- **Usual spending / budget** at the top, then **four groups** (from 4.10.0) — **Living** (changes month to month), **Fixed** (same every month),
+  **Optional** (could cut back) and **Occasional** (a few times a year). Each shows what you spent and what is left; Occasional is kept apart from the budget.
+  Mac and landscape iPad show all four side by side; on a phone, tap a group to see its categories. Only categories over budget are orange.
 - **To assets** lists what went to accounts and pockets next to the plan — rows with a repeat show as planned, others as not yet.
 - Tap a category for a **12-month bar chart** (six at a time, swipe for earlier months — from 4.2.0; from 4.5.0 switch to "12 mo" for the whole year) and its records,
   and record straight into it. From 4.6.0 To assets and Income categories open the same screen.
@@ -96,6 +103,7 @@ a file on Mac, or paste.
 
 ## Home and widget
 
+- From 4.10.0, **budget left** on Home and the widget counts usual spending, without the Occasional group.
 - The **budget card** on Home — this month's income, spending, to assets and left in the bank, with + to record.
 - The **budget widget** — remaining budget (or spending, without a budget) and a bar. Small opens a new record; wider sizes show your
   top three categories as chips that record into that category. Large (iPhone · iPad · Mac) adds category progress and recent records.
