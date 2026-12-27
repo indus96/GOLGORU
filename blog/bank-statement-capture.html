@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>은행 통장 캡처로 생활비 통장 한 번에 적기 | 골고루 블로그</title>
+<meta property="og:site_name" content="골고루">
+<meta name="application-name" content="골고루">
+<meta name="description" content="카드 내역 캡처는 4.0부터 있었는데, 정작 생활비가 빠져나가는 은행 통장 화면은 잘 못 읽었습니다. 통장 화면은 카드사 화면과 생김새가 다르기 때문입니다. 4.6.0부터 카카오뱅크 같은 은행 통장 캡처도 그대로 가져옵니다.">
+<meta property="og:title" content="은행 통장 캡처로 생활비 통장 한 번에 적기">
+<meta property="og:description" content="카드 내역 캡처는 4.0부터 있었는데, 정작 생활비가 빠져나가는 은행 통장 화면은 잘 못 읽었습니다. 통장 화면은 카드사 화면과 생김새가 다르기 때문입니다. 4.6.0부터 카카오뱅크 같은 은행 통장 캡처도 그대로 가져옵니다.">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://golgoru.app/blog/bank-statement-capture.html">
+<meta property="og:url" content="https://golgoru.app/blog/bank-statement-capture.html">
+<meta name="apple-itunes-app" content="app-id=6797157864">
+<link rel="alternate" type="application/rss+xml" title="골고루 블로그" href="https://golgoru.app/blog/rss.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "은행 통장 캡처로 생활비 통장 한 번에 적기", "datePublished": "2026-12-28", "description": "카드 내역 캡처는 4.0부터 있었는데, 정작 생활비가 빠져나가는 은행 통장 화면은 잘 못 읽었습니다. 통장 화면은 카드사 화면과 생김새가 다르기 때문입니다. 4.6.0부터 카카오뱅크 같은 은행 통장 캡처도 그대로 가져옵니다.", "mainEntityOfPage": "https://golgoru.app/blog/bank-statement-capture.html", "author": {"@type": "Organization", "name": "골고루"}}</script>
+<link rel="stylesheet" href="../docs/doc.css?v=4f0521c0">
+</head><body>
+<nav><div class="wrap nav-in">
+  <!-- 앱 이름은 "골고루" 하나다. 로마자를 붙여 쓰면 텍스트로 읽을 때
+       "골고루GOLGORU"가 되어, OAuth 동의 화면 이름과 자동 비교에서 어긋난다. -->
+  <a class="brand" href="../"><img src="../images/app-icon.png" alt="" width="26" height="26">골고루</a>
+  <div class="menu">
+    <button class="menu-btn" type="button" aria-expanded="false">메뉴</button>
+  <div class="nav-links">
+    <a href="../#about">앱 소개</a>
+    <div class="nav-group">
+      <button class="nav-group-btn" type="button" aria-expanded="false">기능</button>
+      <div class="nav-sub">
+      <a href="../#dashboard">홈</a>
+      <a href="../#analysis">구성 리포트</a>
+      <a href="../#rebalance">조정안</a>
+      <a href="../#budget">가계부</a>
+      <a href="../#capture">캡처로 채우기</a>
+      <a href="../docs/portfolio-draft.html">짜보기</a>
+      <a href="../#mac">맥·아이패드</a>
+      </div>
+    </div>
+    <a href="../#principles">원칙</a>
+    <a href="../c/">나눔터</a>
+    <a href="../blog/">블로그</a>
+    <a href="../v/">영상</a>
+    <a href="../#download">다운로드</a>
+  </div>
+  </div>
+  <a class="cta" href="../#download" data-cta="1">앱 받기</a>
+  <a class="lang" href="../en/" hreflang="en"
+     >English</a>
+</div></nav>
+<header class="doc-hero post-hero"><div class="wrap narrow">
+  <a class="back" href="./">← 블로그</a>
+  <p class="post-meta"><span class="eyebrow">가계부</span><time datetime="2026-12-28">2026. 12. 28</time> · 골고루 만든 사람</p>
+  <h1>은행 통장 캡처로 생활비 통장 한 번에 적기</h1>
+  <p class="lead">카드 내역 캡처는 4.0부터 있었는데, 정작 생활비가 빠져나가는 <strong>은행 통장</strong> 화면은 잘 못 읽었습니다. 통장 화면은 카드사 화면과 생김새가 다르기 때문입니다. 4.6.0부터 카카오뱅크 같은 은행 통장 캡처도 그대로 가져옵니다.</p>
+  <div class="hero-img wide"><img src="../images/blog/bank-statement-capture.svg" alt=""></div>
+</div></header>
+<main class="doc-body post"><div class="wrap narrow">
+<h2>무엇이 다른가</h2>
+<p>은행 통장 거래내역은 줄마다 아래에 <strong>시각과 잔액</strong>이 붙습니다. 그리고 카드사 화면과 반대로 <strong>「−」가 나간 돈</strong>입니다.</p>
+<ul><li>「−」가 붙은 줄은 지출, 붙지 않은 줄은 들어온 돈으로 읽습니다.</li><li>줄 아래 「22:06 1,627,250원」 같은 <strong>잔액 줄은 기록이 아니니 뺍니다.</strong></li><li>메모 앞에 <strong>「11/25 가나 보험」</strong>처럼 날짜를 적어 두었다면, 통장에 찍힌 날 대신 그 날로 적습니다. 이체할 때 메모에 날짜를 적는 습관이 있다면 그대로 살아납니다.</li><li>메모 날짜가 화면의 해와 다르면(1월 통장의 「11/28」처럼) 「25년 11월 28일」로 해를 붙여 보여 줍니다.</li></ul>
+<h2>날짜 줄이 안 보이는 화면</h2>
+<p>하루에 거래가 많으면 화면 맨 위의 날짜 줄이 위로 지나가 버립니다. 그래도 읽습니다.</p>
+<ul><li>목록 위 <strong>「날짜가 안 보이는 N줄」</strong>에서 날을 한 번 고르면 그 줄들이 모두 그 날로 들어갑니다.</li><li>다른 날인 줄만 그 줄의 날짜를 눌러 바꿉니다.</li><li>날짜 줄이 화면 위로 지나간 줄은 바로 아래 날짜로 짐작해 「무렵」을 붙여 둡니다.</li><li>같은 날 · 같은 금액으로 <strong>이미 적은 줄은 꺼 둡니다.</strong> 같은 캡처를 두 번 가져와도 두 번 들어가지 않습니다.</li></ul>
+<h2>적금 이체는 「자산으로」</h2>
+<p>통장에서 나간 돈이 모두 쓴 돈은 아닙니다. 적금 · 투자 계좌로 보낸 돈은 모은 돈입니다. 나간 돈 줄의 항목 메뉴 아래에 <strong>「자산으로」 항목</strong>이 있어서, 고르면 그 줄은 쓴 돈이 아니라 자산으로 보낸 돈이 됩니다. 한 번 고르면 다음 캡처부터 같은 메모는 알아서 그 항목으로 고릅니다.</p>
+<h2>글자는 기기 안에서만</h2>
+<p>캡처의 글자는 기기 안에서 읽습니다(Apple 기기는 Apple Vision, Android는 기기에 들어 있는 ML Kit). 이미지는 어디에도 보내지 않고, 저장하지도 않습니다.</p>
+<h2>함께 보기</h2>
+<ul><li><a href="../docs/budget.html">가계부 안내 — 카드 · 통장 내역 캡처로 가져오기</a></li><li><a href="card-capture-budget.html">카드 내역 캡처로 가계부 쓰기 — 연동 없이, 일주일에 5분</a></li><li><a href="saving-is-not-spending.html">저축은 지출이 아니다 — 「자산으로」를 따로 적는 가계부</a></li></ul>
+<aside class="install">
+  <strong>골고루 받기</strong>
+  <p>로그인 없이 둘러보기부터 해 볼 수 있습니다. iPhone · iPad · Mac · Android.</p>
+  <div><a class="cta" href="https://apps.apple.com/kr/app/id6797157864?pt=129252949&ct=blog-bank-statement-capture&mt=8" target="_blank" rel="noopener" data-store="apple">App Store</a><a class="cta" href="https://play.google.com/store/apps/details?id=com.indus96.golgoru&referrer=utm_source%3Dblog%26utm_campaign%3Dbank-statement-capture" target="_blank" rel="noopener" data-store="android">Google Play</a></div>
+</aside>
+<p class="recruit"><strong>안드로이드 테스터 모집 중</strong> — 아이폰에 나와 있는 뭐타지 · 복지비 청구 · 메트로놈의 안드로이드판은 구글 플레이 정식 공개 전입니다. 먼저 써 보실 분은 <a href="../apps/android-test.html">테스트 참여</a>로 오세요.</p>
+</div></main>
+<section class="more-docs"><div class="wrap narrow"><h2>다른 글</h2><div class="doc-cards"><a class="doc-card" href="etf-compare.html">같은 지수 ETF 두 개, 뭐가 다를까 — 나란히 비교하기</a><a class="doc-card" href="repeat-records.html">월세 · 구독료 · 적금은 반복으로 한 번만 적기</a><a class="doc-card" href="usd-assets.html">달러 자산과 원화 자산을 한 화면에</a><a class="doc-card" href="cash-in-weights.html">현금도 비중에 넣어야 하는 이유</a><a class="doc-card" href="rebalance-simulation.html">리밸런싱, 얼마나 자주 해야 할까 — 내 비중으로 지난 5년 돌려 보기</a><a class="doc-card" href="rebalance-plan-rounds.html">리밸런싱을 세 번에 나눠서 — 계획 세우고, 알림 받고, 체크하기</a><a class="doc-card" href="no-server.html">자산 데이터를 서버에 두지 않는 이유</a></div></div></section>
+<footer><div class="wrap foot-in">
+  <div>© 2026 골고루 · 내 자산을 골고루.</div>
+  <div><a href="../">홈</a> · <a href="../docs/getting-started.html">시작하기</a> · <a href="../v/">영상</a> · <a href="../docs/privacy.html">개인정보처리방침</a> · <a href="https://github.com/indus96/GOLGORU" target="_blank" rel="noopener">GitHub</a></div>
+  <div class="foot-sns"><a href="https://www.instagram.com/golgoru.app/" target="_blank" rel="noopener">인스타그램</a> · <a href="https://www.youtube.com/@golgoru_app" target="_blank" rel="noopener">유튜브</a> · <a href="https://x.com/golgoru_app" target="_blank" rel="noopener">X</a></div>
+</div></footer>
+<script src="../site.js?v=2d67238e" defer></script>
+</body></html>
